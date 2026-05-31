@@ -1,0 +1,24 @@
+[submodule "example/directus"]
+	path = example/directus
+	url = https://github.com/directus/directus.git
+[submodule "example/Django-Styleguide-Example"]
+	path = example/Django-Styleguide-Example
+	url = https://github.com/HackSoftware/Django-Styleguide-Example.git
+[submodule "example/netbox"]
+	path = example/netbox
+	url = https://github.com/netbox-community/netbox.git
+[submodule "example/vue-element-admin"]
+	path = example/vue-element-admin
+	url = https://github.com/PanJiaChen/vue-element-admin.git
+[submodule "example/vue-realworld-example-app"]
+	path = example/vue-realworld-example-app
+	url = https://github.com/gothinkster/vue-realworld-example-app.git
+[submodule "example/taiga-back"]
+	path = example/taiga-back
+	url = https://github.com/taigaio/taiga-back.git
+[submodule "example/rest-framework-tutorial"]
+	path = example/rest-framework-tutorial
+	url = https://github.com/encode/rest-framework-tutorial.git
+[submodule "example/django-realworld-example-app"]
+	path = example/django-realworld-example-app
+	url = https://github.com/gothinkster/django-realworld-example-app.git
